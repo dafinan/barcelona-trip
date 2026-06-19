@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- ===== KEEP THIS PAGE OUT OF SEARCH ENGINES & AI CRAWLERS ===== -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, nocache" />
+<meta name="googlebot" content="noindex, nofollow, noimageindex" />
+<meta name="googlebot-news" content="noindex, nofollow" />
+<meta name="bingbot" content="noindex, nofollow" />
+<meta name="referrer" content="no-referrer" />
+<!-- Opt out of AI training/crawling signals -->
+<meta name="robots" content="noai, noimageai" />
+
+<title>Barcelona · Dafina &amp; Blake</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --cream:#FBF6EC;
+    --paper:#FFFDF8;
+    --ink:#2E2620;
+    --soft:#6F6354;
+    --terracotta:#C75B39;
+    --terracotta-dk:#A8482C;
+    --olive:#7A7A4E;
+    --gold:#C99A3D;
+    --plum:#6E2F3C;
+    --line:#E7DCC9;
+    --shadow:0 18px 40px -22px rgba(70,45,25,.45);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em}
+  a{color:inherit}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+  .eyebrow{
+    font-family:'Inter';font-size:.74rem;font-weight:600;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--terracotta);
+  }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,246,236,.86);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  nav .brand{font-family:'Fraunces';font-size:1.15rem;font-weight:600}
+  nav .brand span{color:var(--terracotta)}
+  nav ul{display:flex;gap:26px;list-style:none}
+  nav ul a{font-size:.86rem;font-weight:500;color:var(--soft);text-decoration:none;transition:color .2s}
+  nav ul a:hover{color:var(--terracotta)}
+  @media(max-width:720px){nav ul{display:none}}
+
+  /* ---------- HERO ---------- */
+  header.hero{
+    position:relative;min-height:78vh;display:flex;align-items:flex-end;
+    background:
+      linear-gradient(180deg,rgba(40,25,15,.10) 0%,rgba(40,25,15,.18) 45%,rgba(30,18,10,.78) 100%),
+      url('https://images.pexels.com/photos/16984552/pexels-photo-16984552.jpeg?auto=compress&cs=tinysrgb&w=1600') center 28%/cover no-repeat;
+    color:#fff;
+  }
+  header.hero .wrap{padding-bottom:54px;padding-top:80px}
+  header.hero .eyebrow{color:#FCD9B6}
+  header.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);color:#fff;margin:.18em 0 .12em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+  header.hero p.lede{font-size:1.1rem;max-width:48ch;color:#F3E7D8}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .chip{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(255,253,248,.16);border:1px solid rgba(255,255,255,.32);
+    backdrop-filter:blur(4px);
+    padding:8px 14px;border-radius:999px;font-size:.82rem;font-weight:500;color:#fff;
+  }
+  .chip b{font-weight:600}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:64px 0}
+  .sec-head{max-width:60ch;margin-bottom:34px}
+  .sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:.18em 0 .35em}
+  .sec-head p{color:var(--soft)}
+
+  /* ---------- LOGISTICS CARDS ---------- */
+  #plan{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.grid-3{grid-template-columns:1fr}}
+  .card{
+    background:var(--cream);border:1px solid var(--line);border-radius:16px;
+    padding:24px;box-shadow:var(--shadow);
+  }
+  .card h3{font-size:1.15rem;display:flex;align-items:center;gap:9px;margin-bottom:12px}
+  .card .ico{font-size:1.1rem}
+  .kv{font-size:.9rem;color:var(--soft);margin:.35em 0}
+  .kv b{color:var(--ink);font-weight:600}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86rem;
+    background:#fff;border:1px dashed var(--gold);color:var(--plum);
+    padding:2px 8px;border-radius:6px;font-weight:600;letter-spacing:.03em}
+  .copybtn{
+    cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:8px;
+    padding:8px 12px;font-size:.8rem;font-weight:600;color:var(--terracotta);
+    margin-top:8px;display:inline-flex;align-items:center;gap:6px;transition:all .15s;
+  }
+  .copybtn:hover{background:var(--terracotta);color:#fff;border-color:var(--terracotta)}
+  .copybtn.done{background:var(--olive);color:#fff;border-color:var(--olive)}
+  .addr{font-size:.92rem;color:var(--ink);margin:.3em 0 .1em;font-weight:500}
+  .hotel-opt{padding:14px 0;border-top:1px dotted var(--line)}
+  .hotel-opt:first-of-type{border-top:none;padding-top:4px}
+  .taxi{
+    margin-top:14px;background:#fff;border-left:3px solid var(--terracotta);
+    padding:10px 14px;border-radius:0 10px 10px 0;font-size:.86rem;color:var(--soft);font-style:italic;
+  }
+
+  /* ---------- TIMELINE ---------- */
+  .timeline{position:relative;margin-top:8px}
+  .timeline::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  @media(max-width:600px){.timeline::before{left:10px}}
+  .day{position:relative;padding:0 0 30px 56px}
+  @media(max-width:600px){.day{padding-left:44px}}
+  .day .dot{
+    position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;
+    background:var(--terracotta);color:#fff;display:flex;align-items:center;justify-content:center;
+    font-family:'Fraunces';font-size:.9rem;font-weight:600;box-shadow:0 0 0 4px var(--cream);
+  }
+  @media(max-width:600px){.day .dot{width:22px;height:22px;font-size:.72rem}}
+  .day .date{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+  .day h3{font-size:1.35rem;margin:.12em 0 .3em}
+  .day .act{
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:14px 16px;margin-top:10px;
+  }
+  .day .act .t{font-weight:600;font-size:.95rem}
+  .day .act .meta{font-size:.85rem;color:var(--soft);margin-top:2px}
+  .tag{display:inline-block;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+    padding:3px 9px;border-radius:999px;margin-left:6px;vertical-align:middle}
+  .tag.booked{background:#E9F0E2;color:#566B33}
+  .tag.idea{background:#FBEBDD;color:var(--terracotta-dk)}
+  .ref{font-size:.78rem;color:var(--soft);margin-top:6px}
+
+  /* ---------- IDEAS GALLERY ---------- */
+  #ideas{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .ideas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:820px){.ideas-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:540px){.ideas-grid{grid-template-columns:1fr}}
+  .idea{
+    border-radius:16px;overflow:hidden;background:var(--cream);
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    display:flex;flex-direction:column;
+  }
+  .idea .ph{height:160px;background-size:cover;background-position:center}
+  .idea .body{padding:16px 18px 20px;flex:1;display:flex;flex-direction:column}
+  .idea h3{font-size:1.12rem;margin-bottom:6px}
+  .idea p{font-size:.86rem;color:var(--soft);flex:1}
+  .idea .tk{
+    margin-top:12px;font-size:.8rem;font-weight:600;color:var(--terracotta);
+    text-decoration:none;display:inline-flex;align-items:center;gap:6px;
+  }
+  .idea .tk:hover{text-decoration:underline}
+
+  /* ---------- TIKTOK LIST ---------- */
+  .tk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(max-width:640px){.tk-grid{grid-template-columns:1fr}}
+  .tk-link{
+    display:flex;align-items:center;gap:14px;text-decoration:none;
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:14px 16px;transition:transform .15s,box-shadow .15s,border-color .15s;
+  }
+  .tk-link:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--terracotta)}
+  .tk-link .play{
+    flex:none;width:38px;height:38px;border-radius:10px;background:var(--ink);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:.9rem;
+  }
+  .tk-link .txt b{display:block;font-size:.93rem;color:var(--ink);font-weight:600}
+  .tk-link .txt span{font-size:.78rem;color:var(--soft)}
+
+  /* ---------- MALLORCA ---------- */
+  #mallorca .pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+  .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;
+    padding:8px 15px;font-size:.85rem;font-weight:500;color:var(--ink)}
+  .pill em{color:var(--soft);font-style:normal;font-weight:400}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);color:#E8DDCE;padding:48px 0 40px;text-align:center}
+  footer .display{font-size:1.6rem;color:#fff;margin-bottom:8px}
+  footer p{font-size:.85rem;color:#B6A892;max-width:46ch;margin:0 auto .5em}
+  .private{
+    display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+    padding:7px 14px;border-radius:999px;font-size:.78rem;color:#F0D9BE;
+  }
+  /* ---------- US / POLAROIDS ---------- */
+  #us{background:linear-gradient(180deg,var(--cream),var(--paper));text-align:center}
+  #us .sec-head{margin:0 auto 36px}
+  .polaroids{display:flex;justify-content:center;align-items:flex-start;gap:34px;flex-wrap:wrap}
+  .polaroid{
+    background:#fff;padding:14px 14px 18px;border-radius:4px;
+    box-shadow:0 16px 34px -16px rgba(70,45,25,.5);
+    width:280px;max-width:80vw;transition:transform .25s;
+  }
+  .polaroid:nth-child(1){transform:rotate(-3deg)}
+  .polaroid:nth-child(2){transform:rotate(2.5deg)}
+  .polaroid:hover{transform:rotate(0) scale(1.02)}
+  .polaroid img{
+    width:100%;height:340px;object-fit:cover;border-radius:2px;display:block;background:#EEE6D7;
+  }
+  .polaroid .cap{
+    font-family:'Fraunces';font-style:italic;font-size:1rem;color:var(--soft);
+    padding-top:12px;letter-spacing:.01em;
+  }
+  @media(max-width:600px){.polaroid{width:78vw}.polaroid img{height:300px}}
+
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);
+    background:var(--ink);color:#fff;padding:11px 20px;border-radius:10px;font-size:.86rem;
+    opacity:0;pointer-events:none;transition:all .25s;z-index:100;box-shadow:var(--shadow)
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="wrap">
+    <div class="brand">Barcelona <span>·</span> D &amp; B</div>
+    <ul>
+      <li><a href="#plan">Essentials</a></li>
+      <li><a href="#itinerary">Itinerary</a></li>
+      <li><a href="#ideas">Ideas</a></li>
+      <li><a href="#tiktoks">TikToks</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">A mother &amp; son escape</div>
+    <h1>Barcelona</h1>
+    <p class="lede">Five days of Gaudí, sea air, and late-summer light — Dafina &amp; Blake, June 2026.</p>
+    <div class="hero-meta">
+      <span class="chip">📅 <b>Sat Jun 20 → Thu Jun 25, 2026</b></span>
+      <span class="chip">✈️ <b>Delta · BCN</b></span>
+      <span class="chip">🏨 <b>ME Barcelona</b></span>
+    </div>
+  </div>
+</header>
+
+<!-- ESSENTIALS -->
+<section id="plan">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">The essentials</div>
+      <h2>Flights &amp; where we're staying</h2>
+      <p>Everything to flash at the gate or hand to a taxi driver — all in one place.</p>
+    </div>
+
+    <div class="grid-3">
+      <!-- Flight out -->
+      <div class="card">
+        <h3><span class="ico">🛫</span> Getting there</h3>
+        <p class="kv"><b>Delta DL0128</b></p>
+        <p class="kv">Departs <b>Sat, Jun 20</b> · evening</p>
+        <p class="kv">Confirmation</p>
+        <span class="mono" id="conf">GXW7MA</span>
+        <button class="copybtn" data-copy="GXW7MA" data-label="Confirmation GXW7MA">⧉ Copy code</button>
+      </div>
+
+      <!-- Flight back -->
+      <div class="card">
+        <h3><span class="ico">🛬</span> Coming home</h3>
+        <p class="kv"><b>Delta DL0129</b></p>
+        <p class="kv">Returns <b>Thu, Jun 25</b></p>
+        <p class="kv">Same booking</p>
+        <span class="mono">GXW7MA</span>
+        <button class="copybtn" data-copy="GXW7MA" data-label="Confirmation GXW7MA">⧉ Copy code</button>
+      </div>
+
+      <!-- Hotel -->
+      <div class="card">
+        <h3><span class="ico">🏨</span> ME Barcelona</h3>
+        <p class="kv" style="margin-bottom:8px">Our home base in the Eixample — steps from Plaça de Catalunya &amp; Passeig de Gràcia.</p>
+
+        <div class="hotel-opt">
+          <div class="addr">ME Barcelona <em>· by Meliá</em></div>
+          <div class="kv">Carrer de Casp, 1–13 · 08010 Barcelona</div>
+          <button class="copybtn" data-copy="ME Barcelona, Carrer de Casp 1-13, 08010 Barcelona" data-label="Hotel address">⧉ Copy address for taxi</button>
+        </div>
+
+        <div class="taxi">“Al hotel ME Barcelona, Carrer de Casp, por favor.” — or just show the driver the copied address.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ITINERARY -->
+<section id="itinerary">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Day by day</div>
+      <h2>The loose plan</h2>
+      <p>A few things are locked in (look for the green tags). Everything else is breathing room — fill it from the ideas below.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="day">
+        <div class="dot">21</div>
+        <div class="date">Sunday · Jun 21</div>
+        <h3>Land &amp; settle in</h3>
+        <div class="act">
+          <div class="t">Arrive in Barcelona <span class="tag idea">arrival</span></div>
+          <div class="meta">Drop bags at the Meliá, wander the neighborhood, easy first dinner.</div>
+        </div>
+        <div class="act">
+          <div class="t">Magic Fountain of Montjuïc (optional) <span class="tag idea">idea</span></div>
+          <div class="meta">Free light &amp; music show, Wed–Sun, 9:30–10:30 PM · between Plaça d'Espanya &amp; Montjuïc.</div>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="dot">22</div>
+        <div class="date">Monday · Jun 22</div>
+        <h3>Camp Nou morning</h3>
+        <div class="act">
+          <div class="t">Spotify Camp Nou — 10:00 AM <span class="tag booked">booked</span></div>
+          <div class="meta">FC Barcelona stadium tour.</div>
+          <div class="ref">Ticket locator: <span class="mono">KVE8DFE3YADZ</span></div>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="dot">23</div>
+        <div class="date">Tuesday · Jun 23</div>
+        <h3>Sagrada Família</h3>
+        <div class="act">
+          <div class="t">Sagrada Família — 12:15 PM <span class="tag booked">booked</span></div>
+          <div class="meta">Gaudí's basilica. Arrive ~20 min early for security.</div>
+          <div class="ref">Official ticket ref: <span class="mono">100320914</span> · ⚠︎ cancel/refund the old booking (8270319382).</div>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="dot">24</div>
+        <div class="date">Wednesday · Jun 24</div>
+        <h3>Beach day</h3>
+        <div class="act">
+          <div class="t">Barceloneta / beach <span class="tag booked">planned</span></div>
+          <div class="meta">Sun, swim, long lunch by the water.</div>
+        </div>
+        <div class="act">
+          <div class="t">Magic Fountain at night (optional) <span class="tag idea">idea</span></div>
+          <div class="meta">Runs tonight too — 9:30–10:30 PM.</div>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="dot">25</div>
+        <div class="date">Thursday · Jun 25</div>
+        <h3>Fly home</h3>
+        <div class="act">
+          <div class="t">Delta DL0129 — departure <span class="tag idea">travel</span></div>
+          <div class="meta">Last breakfast, then to BCN airport.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IDEAS -->
+<section id="ideas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Saved &amp; suggested</div>
+      <h2>Ideas to weave in</h2>
+      <p>Not reservations — just things we've been saving. Each card links to the TikTok it came from.</p>
+    </div>
+
+    <div class="ideas-grid">
+      <div class="idea">
+        <div class="ph" style="background-image:url('https://images.pexels.com/photos/27397589/pexels-photo-27397589.jpeg?auto=compress&cs=tinysrgb&w=900')"></div>
+        <div class="body">
+          <h3>Day trip to Blanes</h3>
+          <p>Coastal town up the Costa Brava — book ahead if we go.</p>
+          <a class="tk" href="https://www.tiktok.com/t/ZP8poQQca/" target="_blank" rel="noopener noreferrer">▶ Watch the TikTok</a>
+        </div>
+      </div>
+
+      <div class="idea">
+        <div class="ph" style="background-image:url('https://images.pexels.com/photos/12084570/pexels-photo-12084570.jpeg?auto=compress&cs=tinysrgb&w=900')"></div>
+        <div class="body">
+          <h3>Balloon Museum</h3>
+          <p>Immersive, very photogenic — great for Blake.</p>
+          <a class="tk" href="https://www.tiktok.com/t/ZP8suFJ5H/" target="_blank" rel="noopener noreferrer">▶ Watch the TikTok</a>
+        </div>
+      </div>
+
+      <div class="idea">
+        <div class="ph" style="background-image:url('https://images.pexels.com/photos/24596510/pexels-photo-24596510.jpeg?auto=compress&cs=tinysrgb&w=900')"></div>
+        <div class="body">
+          <h3>Brunch spot</h3>
+          <p>The saved café for a slow morning.</p>
+          <a class="tk" href="https://www.tiktok.com/t/ZP8smbqSY/" target="_blank" rel="noopener noreferrer">▶ Watch the TikTok</a>
+        </div>
+      </div>
+
+      <div class="idea">
+        <div class="ph" style="background-image:url('https://images.pexels.com/photos/36595583/pexels-photo-36595583.jpeg?auto=compress&cs=tinysrgb&w=900')"></div>
+        <div class="body">
+          <h3>Dinner under the stars</h3>
+          <p>Fabra Observatory dinner — book early, it sells out.</p>
+          <a class="tk" href="https://www.tiktok.com/t/ZP8su1tWh/" target="_blank" rel="noopener noreferrer">▶ Watch the TikTok</a>
+        </div>
+      </div>
+
+      <div class="idea">
+        <div class="ph" style="background-image:url('https://images.pexels.com/photos/11840567/pexels-photo-11840567.jpeg?auto=compress&cs=tinysrgb&w=900')"></div>
+        <div class="body">
+          <h3>Cute &amp; aesthetic spots</h3>
+          <p>Pretty, “girly aesthetic” corners of the city.</p>
+          <a class="tk" href="https://www.tiktok.com/t/ZP8sjhgBw/" target="_blank" rel="noopener noreferrer">▶ Watch the TikTok</a>
+        </div>
+      </div>
+
+      <div class="idea">
+        <div class="ph" style="background-image:url('https://images.pexels.com/photos/16428930/pexels-photo-16428930.jpeg?auto=compress&cs=tinysrgb&w=900')"></div>
+        <div class="body">
+          <h3>June-nights guide</h3>
+          <p>A curated list of what to do specifically on June evenings.</p>
+          <a class="tk" href="https://www.tiktok.com/t/ZP8s2mS84/" target="_blank" rel="noopener noreferrer">▶ Watch the TikTok</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIKTOKS -->
+<section id="tiktoks">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">For later</div>
+      <h2>All the TikToks, saved</h2>
+      <p>The full set from the note, so we can revisit any of them on the trip.</p>
+    </div>
+
+    <div class="tk-grid">
+      <a class="tk-link" href="https://www.tiktok.com/t/ZP8poQQca/" target="_blank" rel="noopener noreferrer">
+        <span class="play">▶</span><span class="txt"><b>Day trip — Blanes</b><span>tiktok.com/t/ZP8poQQca</span></span></a>
+      <a class="tk-link" href="https://www.tiktok.com/t/ZP8poAh9D/" target="_blank" rel="noopener noreferrer">
+        <span class="play">▶</span><span class="txt"><b>Curated “things to do” guide</b><span>tiktok.com/t/ZP8poAh9D</span></span></a>
+      <a class="tk-link" href="https://www.tiktok.com/t/ZP8suFJ5H/" target="_blank" rel="noopener noreferrer">
+        <span class="play">▶</span><span class="txt"><b>Balloon Museum</b><span>tiktok.com/t/ZP8suFJ5H</span></span></a>
+      <a class="tk-link" href="https://www.tiktok.com/t/ZP8s2mS84/" target="_blank" rel="noopener noreferrer">
+        <span class="play">▶</span><span class="txt"><b>Best list for June nights</b><span>tiktok.com/t/ZP8s2mS84</span></span></a>
+      <a class="tk-link" href="https://www.tiktok.com/t/ZP8s6NW3e/" target="_blank" rel="noopener noreferrer">
+        <span class="play">▶</span><span class="txt"><b>More things to do</b><span>tiktok.com/t/ZP8s6NW3e</span></span></a>
+      <a class="tk-link" href="https://www.tiktok.com/t/ZP8sjhgBw/" target="_blank" rel="noopener noreferrer">
+        <span class="play">▶</span><span class="txt"><b>Girly aesthetic spots</b><span>tiktok.com/t/ZP8sjhgBw</span></span></a>
+      <a class="tk-link" href="https://www.tiktok.com/t/ZP8smbqSY/" target="_blank" rel="noopener noreferrer">
+        <span class="play">▶</span><span class="txt"><b>Brunch spot</b><span>tiktok.com/t/ZP8smbqSY</span></span></a>
+      <a class="tk-link" href="https://www.tiktok.com/t/ZP8su1tWh/" target="_blank" rel="noopener noreferrer">
+        <span class="play">▶</span><span class="txt"><b>Dinner with stars — Fabra Observatory</b><span>tiktok.com/t/ZP8su1tWh</span></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- MALLORCA -->
+<section id="mallorca" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">If we extend</div>
+      <h2>Mallorca, maybe</h2>
+      <p>Saved spots in case we tack on the island — nothing booked.</p>
+    </div>
+    <div class="pill-row">
+      <span class="pill">Hotel Corazón</span>
+      <span class="pill">Formentor <em>· by Four Seasons</em></span>
+      <span class="pill">Andratx</span>
+      <span class="pill">Port de Sóller</span>
+      <span class="pill">Mondragó Natural Park</span>
+      <span class="pill">Cal Reiet</span>
+      <span class="pill">Cap Rocat</span>
+      <span class="pill">Santanyí <em>· walkable town</em></span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="display">Bon voyage, Dafina &amp; Blake ☀️</div>
+    <p>Made as a private trip companion. Confirmation codes and ticket references live here for convenience.</p>
+    <div class="private">🔒 Private page · not indexed by search engines</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Copied ✓</div>
+
+<script>
+  const toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(window._tt);
+    window._tt = setTimeout(()=>toast.classList.remove('show'), 1600);
+  }
+  document.querySelectorAll('.copybtn').forEach(btn=>{
+    btn.addEventListener('click', async ()=>{
+      const text = btn.getAttribute('data-copy');
+      const label = btn.getAttribute('data-label') || 'Copied';
+      try{
+        await navigator.clipboard.writeText(text);
+      }catch(e){
+        const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);
+        ta.select();document.execCommand('copy');ta.remove();
+      }
+      const orig = btn.innerHTML;
+      btn.classList.add('done'); btn.innerHTML='✓ Copied';
+      showToast(label + ' copied ✓');
+      setTimeout(()=>{btn.classList.remove('done');btn.innerHTML=orig;}, 1600);
+    });
+  });
+</script>
+</body>
+</html>
